@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Leão Fitness</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+<div class="logo">🦁 Leão Fitness</div>
+
+<h1>Bem-vindo</h1>
+<p>Entre na sua conta</p>
+<form id="formLogin">
+
+<input 
+    type="email" 
+    placeholder="Seu email" 
+    id="email"
+    required>
+
+<input 
+    type="password" 
+    placeholder="Sua senha" 
+    id="senha"
+    required>
+
+<select required style="width: 105%;
+          padding: 12px;
+          margin-bottom: 15px;
+          border-radius: 8px;
+          border: none;
+          background: #1f1f1f;
+          color: #fff;"
+          id="perfil">
+    <option value="">Selecione seu perfil</option>
+    <option value="cliente">Cliente</option>
+    <option value="administrador">Administrador</option>
+    <option value="visitante">Visitante</option>
+</select>
+
+<button type="submit">Entrar</button>
+
+</form>
+
+<div class="links">
+<p><a id="esqueci" href="#">Esqueceu a senha?</a></p>
+<p><a id="criar" href="#">Criar conta</a></p>
+<p><a href="index.html">Voltar para a home</a></p>
+<br/>
+</div>
+
+</div>
+
+</body>
+
+</html>
+<script src="js/login.js"></script>
